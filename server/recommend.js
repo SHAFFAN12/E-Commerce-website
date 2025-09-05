@@ -5,7 +5,7 @@ const { MongoClient } = require('mongodb');
 const loadData = async () => {
   try {
     const client = new MongoClient(
-      'mongodb+srv://safwanalimukaddam:0204kakwanplaza@cluster0.islosy4.mongodb.net/?retryWrites=true&w=majority'
+      'mongodb+srv://alimukaddam:0204kakwanplaza@cluster0.islosy4.mongodb.net/?retryWrites=true&w=majority'
     );
     await client.connect();
     
